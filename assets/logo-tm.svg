@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="tmTitle tmDesc">
+  <title id="tmTitle">Tuan Muda monogram</title>
+  <desc id="tmDesc">Champagne-gold TM monogram inside a double-hairline octagon on obsidian navy.</desc>
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="0.15" y2="1">
+      <stop offset="0%" stop-color="#E8CC78"/>
+      <stop offset="50%" stop-color="#C9A84C"/>
+      <stop offset="100%" stop-color="#A07E32"/>
+    </linearGradient>
+    <clipPath id="innerOct">
+      <polygon points="325.65,87.85 424.15,186.35 424.15,325.65 325.65,424.15 186.35,424.15 87.85,325.65 87.85,186.35 186.35,87.85"/>
+    </clipPath>
+  </defs>
+  <rect width="512" height="512" fill="#0B1220"/>
+  <polygon points="331.77,73.07 438.93,180.23 438.93,331.77 331.77,438.93 180.23,438.93 73.07,331.77 73.07,180.23 180.23,73.07" fill="none" stroke="#C9A84C" stroke-width="2.4"/>
+  <polygon points="325.65,87.85 424.15,186.35 424.15,325.65 325.65,424.15 186.35,424.15 87.85,325.65 87.85,186.35 186.35,87.85" fill="none" stroke="#C9A84C" stroke-width="1.2"/>
+  <g clip-path="url(#innerOct)" fill="none" stroke="#C9A84C" stroke-opacity="0.20" stroke-width="0.7">
+    <line x1="128" y1="78" x2="128" y2="434"/>
+    <line x1="168" y1="78" x2="168" y2="434"/>
+    <line x1="208" y1="78" x2="208" y2="434"/>
+    <line x1="248" y1="78" x2="248" y2="434"/>
+    <line x1="288" y1="78" x2="288" y2="434"/>
+    <line x1="328" y1="78" x2="328" y2="434"/>
+    <line x1="368" y1="78" x2="368" y2="434"/>
+    <line x1="78" y1="128" x2="434" y2="128"/>
+    <line x1="78" y1="168" x2="434" y2="168"/>
+    <line x1="78" y1="208" x2="434" y2="208"/>
+    <line x1="78" y1="248" x2="434" y2="248"/>
+    <line x1="78" y1="288" x2="434" y2="288"/>
+    <line x1="78" y1="328" x2="434" y2="328"/>
+    <line x1="78" y1="368" x2="434" y2="368"/>
+    <line x1="112" y1="368" x2="400" y2="148"/>
+  </g>
+  <!-- Compact TM, centered in the octagon -->
+  <path fill="url(#gold)" d="M162 186 L318 186 L318 208 L258 208 L258 342 L232 342 L232 208 L180 208 Z"/>
+  <path fill="url(#gold)" d="M274 342 L274 214 L300 214 L334 286 L368 214 L394 214 L394 342 L368 342 L368 256 L334 320 L300 256 L300 342 Z"/>
+</svg>
