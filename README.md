@@ -1,6 +1,6 @@
 # mudagogo2021-beep.github.io
 
-GitHub Pages user site for Mudasir Khan (Tuan Muda, @youngsirmuda).
+GitHub Pages user site for Tuan Muda (@youngsirmuda).
 
 This repo exists so `robots.txt` and `sitemap.xml` live at the domain root,
 which Google actually reads. Project sites (`/tuanmuda/`, `/atlas-test/`, and so on) stay in their own repos.
